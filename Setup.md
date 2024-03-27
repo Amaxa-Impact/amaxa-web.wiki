@@ -1,6 +1,8 @@
 # Project Setup Guide
 
-Ensure you have the necessary tools and dependencies set up to work on the project efficiently. Follow these steps to set up your environment:
+note: this will not work on school issued devices
+
+note 2: don't be afraid to ask tools like ChatGPT for help
 
 ## Prerequisites
 
