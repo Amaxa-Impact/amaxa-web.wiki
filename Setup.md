@@ -1,8 +1,14 @@
+
+
 # Project Setup Guide
 
 note: this will not work on school issued devices
 
 note 2: don't be afraid to ask tools like ChatGPT for help
+
+## Repo Setup
+
+First please clone the repo, if you have done this previously please run `git pull` before continuing.
 
 ## Prerequisites
 
