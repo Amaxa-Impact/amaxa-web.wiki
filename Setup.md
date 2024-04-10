@@ -47,6 +47,12 @@ With the environment configured, install all project dependencies by running:
 pnpm i
 ```
 
+## Update the database
+
+```
+pnpm db:push
+```
+
 ## Running the Project
 
 Start the development server with:
